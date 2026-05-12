@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Ilustración premium del interior de un bar lounge nocturno">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130d18"/>
+      <stop offset="100%" stop-color="#3a2342"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="32" fill="url(#bg2)"/>
+  <rect x="80" y="140" width="440" height="440" rx="36" fill="#1f1728" opacity="0.9"/>
+  <rect x="680" y="180" width="380" height="400" rx="36" fill="#271830" opacity="0.92"/>
+  <path d="M160 320h360v40H160z" fill="#f6c76b" opacity="0.15"/>
+  <path d="M200 260h300v20H200z" fill="#fff" opacity="0.08"/>
+  <path d="M220 360h260v140H220z" fill="#2d1f3a"/>
+  <circle cx="360" cy="290" r="18" fill="#f6c76b"/>
+  <path d="M710 310h280v18H710z" fill="#f6c76b" opacity="0.18"/>
+  <path d="M740 360h220v190H740z" fill="#2c1f34"/>
+  <circle cx="880" cy="420" r="16" fill="#ffd891" opacity="0.95"/>
+</svg>

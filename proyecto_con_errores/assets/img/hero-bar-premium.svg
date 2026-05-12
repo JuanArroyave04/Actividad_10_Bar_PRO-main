@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Hero de bar premium con terraza nocturna y coctelería">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0912"/>
+      <stop offset="100%" stop-color="#3f1e4b"/>
+    </linearGradient>
+    <radialGradient id="light" cx="70%" cy="20%" r="30%">
+      <stop offset="0%" stop-color="#f8d573" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f8d573" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)" rx="32"/>
+  <circle cx="860" cy="180" r="150" fill="url(#light)"/>
+  <g opacity="0.35" fill="#fff">
+    <rect x="120" y="280" width="240" height="320" rx="28"/>
+    <rect x="410" y="240" width="280" height="380" rx="28"/>
+    <rect x="760" y="330" width="260" height="280" rx="28"/>
+  </g>
+  <path d="M390 460c0-68 55-123 123-123s123 55 123 123v110H390V460z" fill="#1c1225"/>
+  <path d="M410 510h224v82H410z" fill="#2f1d39"/>
+  <path d="M523 412c-43 0-78 35-78 78v12h156v-12c0-43-35-78-78-78z" fill="#f8d573" opacity="0.98"/>
+  <path d="M523 330c-10 0-18 8-18 18v40h36v-40c0-10-8-18-18-18z" fill="#f6c76b"/>
+  <path d="M500 386c0-40 25-70 53-70s53 30 53 70" stroke="#f8d573" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M320 520c46 12 98 15 150 2" stroke="#f8d573" stroke-width="18" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="880" cy="560" r="137" fill="#ffffff" opacity="0.06"/>
+  <circle cx="200" cy="150" r="62" fill="#ffffff" opacity="0.08"/>
+  <circle cx="1000" cy="260" r="36" fill="#ffffff" opacity="0.12"/>
+</svg>
